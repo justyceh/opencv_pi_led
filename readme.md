@@ -1,6 +1,8 @@
 # OPENCV + RASPBERRY PI + BREADBOARD LED CONTROL
+Video Link: https://www.youtube.com/shorts/M1fQ1sT0uz4
 - This project is one of my first embedded system projects that uses Mediapipe and Opencv to control the leds on a breadboard
 - We use raspberry pi as our brain and the digital pins to interact with our circuit components
+
 
 
 # Things i learned
