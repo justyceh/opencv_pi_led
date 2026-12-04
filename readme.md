@@ -3,7 +3,7 @@ Video Link: https://www.youtube.com/shorts/M1fQ1sT0uz4
 - This project is one of my first embedded system projects that uses Mediapipe and Opencv to control the leds on a breadboard
 - We use raspberry pi as our brain and the digital pins to interact with our circuit components
 
-
+![Project Screenshot](piledopencvimg.png)
 
 # Things i learned
 - Current and power enters into an led through an anode (the long leg of a led) and exits through the cathode (the short leg)
